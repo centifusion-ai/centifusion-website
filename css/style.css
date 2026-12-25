@@ -520,6 +520,10 @@ details p {
     sans-serif;
   overflow-wrap: anywhere;
 }
+.contact-layout .office-address {
+  font-size: 22px;
+  line-height: 1.4;
+}
 form {
   background: var(--blue-pale);
   border-radius: 10px;
@@ -946,6 +950,9 @@ footer li a {
 }
 footer li a:hover {
   text-decoration: underline;
+}
+footer .footer-address {
+  padding-top: 5px;
 }
 footer p.legal {
   margin-top: 44px;
